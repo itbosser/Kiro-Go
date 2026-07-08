@@ -1,0 +1,33 @@
+# Build artifacts
+/kiro-go
+/kiro-go.exe
+*.exe
+*.test
+*.out
+
+# Runtime data
+/data/
+*.log
+
+# Editor / OS
+.idea/
+.vscode/
+.claude/
+.DS_Store
+Thumbs.db
+
+# Zeabur local CLI context (contains personal project/service IDs)
+.zeabur/
+
+# Local backups / scratch
+backup*/
+PR-*.md
+
+# Internal dev notes — not for publication
+# INTEGRATION_PROMPTS.md: contains local personal paths + internal task plan
+# SECURITY_AUDIT.md: lists unpatched vulnerabilities — do NOT publish until fixed
+INTEGRATION_PROMPTS.md
+SECURITY_AUDIT.md
+
+# Playwright MCP test artifacts
+.playwright-mcp/
